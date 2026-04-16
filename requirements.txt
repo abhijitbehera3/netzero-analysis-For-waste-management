@@ -1,0 +1,9 @@
+streamlit==1.25.0
+pandas
+numpy
+plotly
+sqlalchemy
+aiosqlite
+cryptography
+scikit-learn
+joblib
